@@ -107,7 +107,7 @@ def scrape_google_maps(search_query, max_results=50):
                 time.sleep(1)
             time.sleep(3)
             
-            # নতুন results check
+            # check  new results
             new_count = page.locator('div[role="feed"] a[href*="/maps/place/"]').count()
             if new_count == last_count:
                 no_new_count += 1
@@ -121,7 +121,7 @@ def scrape_google_maps(search_query, max_results=50):
     
     return businesses
 
-# ৫টা এলাকা থেকে data আনবে
+
 queries = [
     "restaurants in Manhattan New York",
     "restaurants in Brooklyn New York",
